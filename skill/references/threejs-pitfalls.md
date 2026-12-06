@@ -18,7 +18,11 @@ Each item cost at least one fix round in a past project. Check the relevant ones
 
 ## Text and logos
 
-- **Copy text and logos from the reference instead of retyping them.** Crop the lettering or logo out of the reference image and use it as a decal texture, or trace its outlines. Retyped text in a different font and rebuilt logos were the main look complaint on both pilot spacesuit models.
+- **Use the approved master for exact branding.** Check every placement for proportions, color, orientation, cropping, mirroring and legibility after export. Without a master, use an authorized reference crop or trace as a labeled approximation. Ask for the source if exact matching is required. Retyped lettering and rebuilt logos were the main look complaint on both pilot spacesuit models.
+
+## Assembled structures
+
+- **Railings crossing stairs or trim.** Derive rail ends, landings and openings from the same anchors. Inspect the complete assembly from both sides and through moving parts' full travel. Check clearance against surrounding meshes and colliders, distinguishing designed joints from intrusions. Repeat on the reimported asset when delivering a file.
 
 ## Export (GLB / glTF)
 
@@ -29,7 +33,7 @@ Each item cost at least one fix round in a past project. Check the relevant ones
 ## Rendering and screenshots
 
 - **Meshes missing from screenshots or tests while state says they're present.** Shaders were still compiling. Before capturing or testing, `await renderer.compileAsync(scene, camera)`, render a frame, and check every part is actually drawn. Visibility flags alone are not proof.
-- **Stale captures.** Hidden or background browser tabs slow or pause their render loop. Bring the tab to the front, wait, and confirm the image changed before drawing conclusions.
+- **Stale captures.** Hidden or background browser tabs slow or pause their render loop. Bring the tab to the front and verify the frame advanced and the intended revision and camera were loaded. For a static scene, fresh frames can look identical.
 - **Toon or cel shading looks washed out.** Usually the camera is looking at the shadow side. Put the key light on the camera side, as the reference drawing is lit, before tuning colours.
 - **Mirrored views.** If any review camera flips the canvas, all modes (review, capture, play) must use the same handedness, or comparisons will mislead.
 
